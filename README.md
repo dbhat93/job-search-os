@@ -622,7 +622,7 @@ The eval suites in `tests/v3.2-evals.md` and `tests/v4.9-evals.md` are manual sp
 
 ## Contributing
 
-Open an issue or PR with:
+Open an issue with:
 
 - Repro steps
 - Current behavior
